@@ -1,12 +1,10 @@
-## Testing on various platforms using VM
-
-### Requirements (tested on Mac OS X 10.10.)
+## Requirements (tested on Mac OS X 10.10.)
 
 * Vagrant (tested with 1.7.4)
 * VirtualBox ~~(tested with 4.3.2)~~ (not running with 4.3.2, tested with 5.0.8)
 * local git repository directory called `$gitlocal` (so that the vagrant machines can be shared with co-developers)
 
-### Procedure
+## Procedure
 
 * enforce requirements
 * move to local git root `cd $gitlocal`
@@ -33,7 +31,7 @@ end
 * the content of the folder, vagrant was initialized in will be provided on the VM under `/vagrant`
 
 
-### Virtual Machines
+## Virtual Machines
 
 The following machines were tested with Vagrant and VirtualBox on MacOS X 10.10.
 Installation and execution of SNAp2 was successfully tested on these machines.
