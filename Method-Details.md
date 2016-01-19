@@ -1,17 +1,17 @@
 ### Training / Test data
 
 #### Variants
-101,515 variants from PMD, SwissProt, OMIM, and HumVar either classified as 'neutral' or 'effect'
+101,515 variants from PMD, SwissProt, OMIM, and HumVar either classified as _neutral_ or _effect_
 * _PMD_: = Protein Mutant Database
-  * PMD annotations 'no change' --> neutral
-  * PMD annotations with any level of in- or decrease in function --> effect
-  * 51,817 variants (13,638 neutral, 38,179 effect) in 4,061 proteins
+  * PMD annotations 'no change' --> _neutral_
+  * PMD annotations with any level of in- or decrease in function --> _effect_
+  * 51,817 variants (13,638 _neutral_, 38,179 _effect_) in 4,061 proteins
 * _EC_: Enzyme Commission number (EC number) retrieved from SwissProt that classifies an enzyme's function
-  * Two variants have the same number --> neutral
-  * 26,840 neutral variants in 2,146 proteins
+  * Two variants have the same number --> _neutral_
+  * 26,840 _neutral_ variants in 2,146 proteins
 * _Disease_: OMIM & HumVar are disease databases
-  * disease-associated variants --> effect
-  * 22,858 effect variants in 3,537 proteins
+  * disease-associated variants --> _effect_
+  * 22,858 _effect_ variants in 3,537 proteins
 
 #### tenfold cross-validation
 * 8 subsets for training, 1 for cross-training, 1 for testing
@@ -36,11 +36,10 @@ Three subsets of the data are used for evaluation
 
 <table>
   <tr>
-    <td colspan = "2"></td>
+    <td colspan = "2" rowspan = "2"></td>
     <th colspan = "2" align = "center">predicted</th>
  </tr>
   <tr>
-    <td colspan = "2"></td>
     <th align = "center">effect</th>
     <th align = "center">neutral</th>
   </tr>
@@ -57,6 +56,12 @@ Three subsets of the data are used for evaluation
   </tr>
 </table>
 
+* accuracy and coverage, either for _effect_ and for _neutral_
+* F-measure, either for _effect_ and for _neutral_
+* two-state accuracy (Q2) for combined performance
+* Matthews Correlation Coefficient (MCC) for combined performance
+* Standard deviation and standard error are calculated using bootstrapping
+  * n = 1000 bootstrap sets
 
 
 #### Comparison to other Methods
