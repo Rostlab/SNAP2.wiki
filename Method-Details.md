@@ -1,3 +1,5 @@
+All information and images extracted from [Better prediction of functional effects for sequence variants.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4480835/pdf/1471-2164-16-S8-S1.pdf) by M. Hecht et al.
+
 ### Training / Test data
 
 #### Variants
@@ -30,6 +32,9 @@ Three subsets of the data are used for evaluation
 * _ALL_ = _PMD_ + _EC_ + _Disease_ --> 101,515 variants in 9,744 proteins
 * _PMD\_HUMAN_ = human mutations in _PMD_ --> 9,657 variants in 678 human sequences
 * _PMD\_NON-HUMAN_ = non-human mutations in _PMD_ --> 42,160 variants in 3,383 sequences
+* particular proteins
+  * LacI repressor from E. coli --> 4,041 variants
+  * HIV-1 protease --> 336 variants
 
 #### Evaluation Measures
 * Confusion matrix
@@ -62,6 +67,12 @@ Three subsets of the data are used for evaluation
 * Matthews Correlation Coefficient (MCC) for combined performance
 * Standard deviation and standard error are calculated using bootstrapping
   * n = 1000 bootstrap sets
+  * for each set 50 % of all variants are chosen randomly without replacement
+  * standard deviation: difference of each test set from the overall performance
+  * standard error: standard deviation divided by the square root of the sample size
+* reliability indeed (RI)
+* Receiver Operating Characteristic (ROC) curve and area under curve (AUC)
 
+#### Comparison with other Methods
 
-#### Comparison to other Methods
+![](https://github.com/Rostlab/SNAP2/blob/develop/doc/ROC.png?raw=true)
