@@ -1,6 +1,6 @@
 ### Training / Test data
 
-## Variants
+#### Variants
 101,515 variants from PMD, SwissProt, OMIM, and HumVar either classified as 'neutral' or 'effect'
 * _PMD_: = Protein Mutant Database
   * PMD annotations 'no change' --> neutral
@@ -13,7 +13,7 @@
   * disease-associated variants --> effect
   * 22,858 effect variants in 3,537 proteins
 
-## tenfold cross-validation
+#### tenfold cross-validation
 * 8 subsets for training, 1 for cross-training, 1 for testing
 * the different subsets were chosen to be not significantly sequence similar
   * all-against-all alignments using PSI-BLAST
@@ -25,11 +25,11 @@
 
 ### Evaluation
 
-## Evaluation Data
+#### Evaluation Data
 Three subsets of the data are used for evaluation
 * _ALL_ = _PMD_ + _EC_ + _Disease_ --> 101,515 variants in 9,744 proteins
 * _PMD\_HUMAN_ = human mutations in _PMD_ --> 9,657 variants in 678 human sequences
 * _PMD\_NON-HUMAN_ = non-human mutations in _PMD_ --> 42,160 variants in 3,383 sequences
-## Evaluation Measures
+#### Evaluation Measures
 
-## Comparison to other Methods
+#### Comparison to other Methods
