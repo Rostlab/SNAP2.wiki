@@ -36,13 +36,11 @@ Three subsets of the data are used for evaluation
 
 <table>
   <tr>
-    <td></td>
-    <td></td>
+    <td colspan = "2"></td>
     <th colspan = "2" align = "center">predicted</th>
  </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td colspan = "2"></td>
     <th align = "center">effect</th>
     <th align = "center">neutral</th>
   </tr>
