@@ -1,22 +1,35 @@
 ### Training / Test data
 
-* 101,515 variants from PMD, SwissProt, OMIM, and HumVar either classified as 'neutral' or 'effect'
-  * PMD = Protein Mutant Database
-    * PMD annotations 'no change' --> neutral
-    * PMD annotations with any level of in- or decrease in function --> effect
-    * 51,817 variants (13,638 neutral, 38,179 effect) in 4,061 proteins
-  * Enzyme Commission number (EC number) retrieved from SwissProt that classifies an enzyme's function
-    * Two variants have the same number --> neutral
-    * 26,840 neutral variants in 2,146 proteins
-  * OMIM & HumVar are disease databases
-    * disease-associated variants --> effect
-    * 22,858 effect variants in 3,537 proteins
-* tenfold cross-validation
-  * 8 subsets for training, 1 for cross-training, 1 for testing
-  * the different subsets were chosen to be not significantly sequence similar
-    * all-against-all alignments using PSI-BLAST
-    * use all hits with E-values < 10E-3
-    * creation of an undirected graph: proteins are vertices and they are linked by an edge if they appear as blast hit
-    * clustering of the graph using single linkage clustering so that those proteins with a high sequence similarity are in one cluster
-    * the resulting clusters are randomly grouped together so that ten subsets of roughly similar size remain
+## Variants
+101,515 variants from PMD, SwissProt, OMIM, and HumVar either classified as 'neutral' or 'effect'
+* _PMD_: = Protein Mutant Database
+  * PMD annotations 'no change' --> neutral
+  * PMD annotations with any level of in- or decrease in function --> effect
+  * 51,817 variants (13,638 neutral, 38,179 effect) in 4,061 proteins
+* _EC_: Enzyme Commission number (EC number) retrieved from SwissProt that classifies an enzyme's function
+  * Two variants have the same number --> neutral
+  * 26,840 neutral variants in 2,146 proteins
+* _Disease_: OMIM & HumVar are disease databases
+  * disease-associated variants --> effect
+  * 22,858 effect variants in 3,537 proteins
 
+## tenfold cross-validation
+* 8 subsets for training, 1 for cross-training, 1 for testing
+* the different subsets were chosen to be not significantly sequence similar
+  * all-against-all alignments using PSI-BLAST
+  * use all hits with E-values < 10E-3
+  * creation of an undirected graph: proteins are vertices and they are linked by an edge if they appear as blast hit
+  * clustering of the graph using single linkage clustering so that those proteins with a high sequence similarity are in one cluster
+  * the resulting clusters are randomly grouped together so that ten subsets of roughly similar size remain
+
+
+### Evaluation
+
+## Evaluation Data
+Three subsets of the data are used for evaluation
+* _ALL_ = _PMD_ + _EC_ + _Disease_ --> 101,515 variants in 9,744 proteins
+* _PMD\_HUMAN_ = human mutations in _PMD_ --> 9,657 variants in 678 human sequences
+* _PMD\_NON-HUMAN_ = non-human mutations in _PMD_ --> 42,160 variants in 3,383 sequences
+## Evaluation Measures
+
+## Comparison to other Methods
