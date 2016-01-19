@@ -75,4 +75,4 @@ Three subsets of the data are used for evaluation
 
 #### Comparison with other Methods
 
-![](https://github.com/Rostlab/SNAP2/blob/develop/doc/ROC.png?raw=true)
+<img src="https://github.com/Rostlab/SNAP2/blob/develop/doc/ROC.png?raw=true" style="width: 100px;"/>
