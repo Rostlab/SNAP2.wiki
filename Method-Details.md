@@ -30,6 +30,35 @@ Three subsets of the data are used for evaluation
 * _ALL_ = _PMD_ + _EC_ + _Disease_ --> 101,515 variants in 9,744 proteins
 * _PMD\_HUMAN_ = human mutations in _PMD_ --> 9,657 variants in 678 human sequences
 * _PMD\_NON-HUMAN_ = non-human mutations in _PMD_ --> 42,160 variants in 3,383 sequences
+
 #### Evaluation Measures
+* Confusion matrix
+
+<table>
+  <tr>
+    <td></td>
+    <td></td>
+    <th colspan = "2" align = "center">predicted</th>
+ </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <th align = "center">effect</th>
+    <th align = "center">neutral</th>
+  </tr>
+  <tr>
+    <th rowspan = "2" align = "center">experimentally <br> tested</th>
+    <th align = "center">effect</th>
+    <td align = "center">TP</td>
+    <td align = "center">FN</td>
+  </tr>
+  <tr>
+    <th align = "center">neutral</th>
+    <td align = "center">FP</td>
+    <td align = "center">TN</td>
+  </tr>
+</table>
+
+
 
 #### Comparison to other Methods
