@@ -75,4 +75,15 @@ Three subsets of the data are used for evaluation
 
 #### Comparison with other Methods
 
+* SNAP2 was compared with the original version SNAP, SIFT, and PolyPhen-2
+
 <img src="https://github.com/Rostlab/SNAP2/blob/develop/doc/ROC.png?raw=true" width="400"/>
+
+* in general worse performance for _neutral_ than for _effect_ variants on _PMD\_HUMAN_ due to the lower number of _neutral_ variants
+* SNAP2 also outperforms combinations of the other methods on the _PMD\_HUMAN_ set
+<img src="https://github.com/Rostlab/SNAP2/blob/develop/doc/MethodCombinations.png?raw=true" width="800"/>
+* usage of only "difficult" variants reveals that SNAP2 outperformed the other methods
+  * "difficult" --> methods disagree (22,625 variants)
+  * "easy" --> every method right (67,912 variants)
+  * "unsolvable" --> no method right (9,624 variants)
+* In the set of difficult variants from _PMD\_HUMAN_ 305 variants were only correctly predicted by SNAP2. A closer look reveals that an improvement of SNAP2 is that several sources of information are used and not only alignments.
