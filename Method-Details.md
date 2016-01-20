@@ -9,7 +9,7 @@ All information and images extracted from [Better prediction of functional effec
   * PMD annotations with any level of in- or decrease in function --> _effect_
   * 51,817 variants (13,638 _neutral_, 38,179 _effect_) in 4,061 proteins
 * _EC_: Enzyme Commission number (EC number) retrieved from SwissProt that classifies an enzyme's function
-  * Two variants have the same number --> _neutral_
+  * Two variants have the same number and their sequence identity is high enough (> 40 %) --> _neutral_
   * 26,840 _neutral_ variants in 2,146 proteins
 * _Disease_: OMIM & HumVar are disease databases
   * disease-associated variants --> _effect_
