@@ -7,3 +7,4 @@ Pages:
 * [[Testing on various platforms using VM]]
 * [[Method Details]]
 * [[Old README by Maximilian Hecht]]
+* [See older wiki on Rostlab.org](https://rostlab.org/owiki/index.php/Snap2)
